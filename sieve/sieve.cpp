@@ -9,7 +9,7 @@ void bad_or_good(int K,int L) {
     is_prime[0] = false;
     is_prime[1] = false;
     vector<int> primes;
-    for(int i=2;i<L;i++) {
+    for(int i=2l;i<L;i++) {
         if(is_prime[i]) {
             primes.push_back(i);
             if(K%i==0) {
